@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Desafio</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title">Desafio Widget Financeiro</h1>
+
+        <main class="main">
+            <div class="card">
+
+                <div class="card-header">
+                    <h2 class="card-title">Saldo atual</h2>
+                    <div class="card-icons">
+                        <span class="material-symbols-outlined card-change" data-action="btnChange">
+                            change_circle
+                        </span>
+                        <span class="material-symbols-outlined card-visibility" data-action="btnVisibility">
+                            visibility
+                        </span>
+                    </div>
+                </div>
+
+                <h2 class="card-balance" data-value="card-balance">R$ 5.000,00</h2>
+
+                <div class="card-footer">
+
+                    <div class="indicator">
+                        <div class="indicator-entry">
+                            <span class="material-symbols-outlined icon-entry">
+                                keyboard_arrow_up
+                            </span>
+                            <p class="indicator-text">Entradas</p>
+                        </div>
+
+                        <div class="entry-value">
+                            <span class="material-symbols-outlined icon icon-green">
+                                arrow_upward
+                            </span>
+                            <p class="text-value" data-value="text-value">R$ 1.200,00</p>
+                        </div>
+                    </div>
+
+                    <div class="indicator">
+                        <div class="indicator-out">
+                            <span class="material-symbols-outlined icon-out">
+                                keyboard_arrow_down
+                            </span>
+                            <p class="indicator-text">Saídas</p>
+                        </div>
+
+                        <div class="out-value">
+                            <span class="material-symbols-outlined icon icon-red">
+                                arrow_downward
+                            </span>
+                            <p class="text-value" data-value="text-value">R$ 850,00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
